@@ -1,21 +1,21 @@
 {
- "key": "ac522ecf",
+ "key": "d19871e4",
  "stars": 6,
- "contributions": 305,
+ "contributions": 312,
  "repos": 17,
  "followers": 4,
  "languages": [
   [
+   "Smali",
+   422363134
+  ],
+  [
    "JavaScript",
-   7086536
+   7227856
   ],
   [
    "HTML",
    5664578
-  ],
-  [
-   "Smali",
-   253569
   ],
   [
    "Kotlin",
@@ -23,7 +23,11 @@
   ],
   [
    "Python",
-   31257
+   51094
+  ],
+  [
+   "GLSL",
+   24998
   ],
   [
    "CSS",
@@ -122,17 +126,21 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 9,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 5
  },
  "pins": [
