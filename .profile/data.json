@@ -1,25 +1,33 @@
 {
- "key": "d3da9e30",
+ "key": "3fc44076",
  "stars": 6,
- "contributions": 330,
+ "contributions": 349,
  "repos": 18,
  "followers": 4,
  "languages": [
   [
    "JavaScript",
-   7115689
+   7105147
   ],
   [
    "HTML",
-   5711528
+   5672174
   ],
   [
    "Kotlin",
    315126
   ],
   [
+   "Rust",
+   23050
+  ],
+  [
    "CSS",
-   21605
+   21131
+  ],
+  [
+   "Java",
+   1512
   ],
   [
    "GLSL",
@@ -128,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 19,
     "day": 11,
     "today": true
    },
@@ -136,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [
@@ -215,12 +223,12 @@
    "topics": []
   },
   {
-   "name": "Clift",
-   "url": "https://github.com/Deepleakk/Clift",
+   "name": "Kuretune",
+   "url": "https://github.com/Deepleakk/Kuretune",
    "text": "Pemutar YouTube Music pribadi untuk Android, dibangun dengan web app + Capacitor.",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "Rust",
    "topics": []
   },
   {
