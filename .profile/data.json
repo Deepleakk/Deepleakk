@@ -1,17 +1,17 @@
 {
- "key": "18cbb611",
+ "key": "d3da9e30",
  "stars": 6,
- "contributions": 323,
- "repos": 17,
+ "contributions": 330,
+ "repos": 18,
  "followers": 4,
  "languages": [
   [
    "JavaScript",
-   7086536
+   7115689
   ],
   [
    "HTML",
-   5664578
+   5711528
   ],
   [
    "Kotlin",
@@ -19,7 +19,7 @@
   ],
   [
    "CSS",
-   5381
+   21605
   ],
   [
    "GLSL",
@@ -123,16 +123,20 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 7,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 5
  },
  "pins": [
@@ -208,6 +212,15 @@
    "fork": true,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Clift",
+   "url": "https://github.com/Deepleakk/Clift",
+   "text": "Pemutar YouTube Music pribadi untuk Android, dibangun dengan web app + Capacitor.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
