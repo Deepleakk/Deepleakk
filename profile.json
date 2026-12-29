@@ -8,13 +8,13 @@
   "iconFill": true,
   "order": [
     "hero",
-    "wave",
     "about",
     "projects",
     "stack",
     "stats",
-    "socials",
     "buttons",
+    "socials",
+    "wave",
     "streak"
   ],
   "hidden": [
@@ -59,6 +59,10 @@
       {
         "icon": "movie_edit",
         "label": "Random Shit Editing Skill"
+      },
+      {
+        "icon": "videogame_asset",
+        "label": "Playing Games"
       }
     ]
   },
@@ -103,6 +107,10 @@
           {
             "icon": "brand:railway",
             "label": "Railway"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "AnLinux"
           }
         ]
       }
@@ -165,10 +173,16 @@
   "buttons": {
     "items": [
       {
-        "icon": "terminal",
+        "icon": "language",
         "label": "My Fav Anime Stream Website",
         "url": "https://miruro.moe",
-        "style": "tonal"
+        "style": "filled"
+      },
+      {
+        "icon": "sports_esports",
+        "label": "Geometry Dash Web Port",
+        "url": "https://opendashweb.com/",
+        "style": "filled"
       }
     ],
     "card": true
