@@ -1,0 +1,322 @@
+{
+ "key": "9ccc5e8f",
+ "stars": 6,
+ "contributions": 370,
+ "repos": 19,
+ "followers": 4,
+ "languages": [
+  [
+   "JavaScript",
+   7113504
+  ],
+  [
+   "HTML",
+   5673778
+  ],
+  [
+   "Kotlin",
+   405055
+  ],
+  [
+   "CSS",
+   26514
+  ],
+  [
+   "Rust",
+   23050
+  ],
+  [
+   "Java",
+   1512
+  ],
+  [
+   "GLSL",
+   1233
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "i",
+   "url": "https://github.com/Deepleakk/i",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "portofolio",
+   "url": "https://github.com/Deepleakk/portofolio",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ourin-3.1",
+   "url": "https://github.com/Deepleakk/ourin-3.1",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "my-WhatsApp-bot",
+   "url": "https://github.com/Deepleakk/my-WhatsApp-bot",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "reposiapainianj",
+   "url": "https://github.com/Deepleakk/reposiapainianj",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "i",
+   "url": "https://github.com/Deepleakk/i",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "clown",
+   "url": "https://github.com/Deepleakk/clown",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "starseed",
+   "url": "https://github.com/Deepleakk/starseed",
+   "text": "A simple WhatsApp bot built on Baileys",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Deepleakk",
+   "url": "https://github.com/Deepleakk/Deepleakk",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Parroot",
+   "url": "https://github.com/Deepleakk/Parroot",
+   "text": "A terminal app for Android built on a proot distro - Parrot OS userland without root.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Kuretune",
+   "url": "https://github.com/Deepleakk/Kuretune",
+   "text": "Pemutar YouTube Music pribadi untuk Android, dibangun dengan web app + Capacitor.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Neura-Move",
+   "url": "https://github.com/Deepleakk/Neura-Move",
+   "text": "Neura Move - 3D motion editor (Kotlin + OpenGL ES)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Citila",
+   "url": "https://github.com/Deepleakk/Citila",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "usisj",
+   "url": "https://github.com/Deepleakk/usisj",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Clan-7Souls",
+   "url": "https://github.com/Deepleakk/Clan-7Souls",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "nKsksow",
+   "url": "https://github.com/Deepleakk/nKsksow",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "JAWAD-MD",
+   "url": "https://github.com/Deepleakk/JAWAD-MD",
+   "text": "Fast, Smart, & Packed with Features. Meet JAWAD-MD – Your Ultimate Advance New WhatsApp Bot",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Lara-3V",
+   "url": "https://github.com/Deepleakk/Lara-3V",
+   "text": "Lara MD | World Best Whatsapp Bot",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Ourin-AI-2.2.0",
+   "url": "https://github.com/Deepleakk/Ourin-AI-2.2.0",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Knightbot-MD",
+   "url": "https://github.com/Deepleakk/Knightbot-MD",
+   "text": "A simple WhatsApp bot to manage groups",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
