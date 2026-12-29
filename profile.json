@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "login": "Deepleakk",
+  "seed": "#FFFFFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "wave",
+    "about",
+    "projects",
+    "stack",
+    "stats",
+    "socials",
+    "buttons",
+    "streak"
+  ],
+  "hidden": [
+    "streak",
+    "buttons"
+  ],
+  "hero": {
+    "greeting": "Hello! I Am",
+    "name": "",
+    "subtitle": "A Random Github User.",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "code",
+        "label": "Absolute Vibecoder"
+      },
+      {
+        "icon": "brand:aircall",
+        "label": "Ai Enthusiast "
+      },
+      {
+        "icon": "brand:aircall",
+        "label": "I Love Gemini"
+      }
+    ]
+  },
+  "about": {
+    "title": "Me? I Love To Something Like...",
+    "items": [
+      {
+        "icon": "headphones",
+        "label": "Hearing Music"
+      },
+      {
+        "icon": "brand:dependabot",
+        "label": "Building WhatsApp bots"
+      },
+      {
+        "icon": "language",
+        "label": "Creating Random Useless Website"
+      },
+      {
+        "icon": "movie_edit",
+        "label": "Random Shit Editing Skill"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Never User Many Tools In My Live But...",
+    "groups": [
+      {
+        "title": "",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "terminal_2",
+            "label": "Termux"
+          },
+          {
+            "icon": "brand:acode",
+            "label": "Acode"
+          },
+          {
+            "icon": "brand:parrotsecurity",
+            "label": "ParrotOS (proot)"
+          },
+          {
+            "icon": "brand:android",
+            "label": "ADB Shell"
+          },
+          {
+            "icon": "brand:termius",
+            "label": "Termius"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "Parroot",
+      "Kuretune"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "My Last Github Activities",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/kureanken"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://tiktok.com/@repl.sh"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/deepleakk"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "terminal",
+        "label": "Parroot",
+        "url": "https://github.com/Deepleakk/Parroot",
+        "style": "tonal"
+      }
+    ],
+    "card": true
+  }
+}
