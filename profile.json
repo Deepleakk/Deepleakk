@@ -18,8 +18,7 @@
     "streak"
   ],
   "hidden": [
-    "streak",
-    "buttons"
+    "streak"
   ],
   "hero": {
     "greeting": "Hello! I Am",
@@ -64,7 +63,7 @@
     ]
   },
   "stack": {
-    "title": "Never User Many Tools In My Live But...",
+    "title": "Never Used Many Tools In My Live But...",
     "groups": [
       {
         "title": "",
@@ -74,7 +73,7 @@
             "label": "Git"
           },
           {
-            "icon": "terminal_2",
+            "icon": "terminal",
             "label": "Termux"
           },
           {
@@ -92,6 +91,18 @@
           {
             "icon": "brand:termius",
             "label": "Termius"
+          },
+          {
+            "icon": "brand:tailscale",
+            "label": "Tailscale"
+          },
+          {
+            "icon": "brand:replit",
+            "label": "Replit"
+          },
+          {
+            "icon": "brand:railway",
+            "label": "Railway"
           }
         ]
       }
@@ -103,12 +114,19 @@
       "Parroot",
       "Kuretune"
     ],
-    "overrides": {},
+    "overrides": {
+      "Parroot": {
+        "shape": "gem"
+      },
+      "Kuretune": {
+        "shape": "gem"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
-    "title": "My Last Github Activities",
+    "title": "My Useless Github Activities",
     "stars": "Stars earned",
     "contributions": "Contributions this year",
     "repos": "Public repos",
@@ -148,8 +166,8 @@
     "items": [
       {
         "icon": "terminal",
-        "label": "Parroot",
-        "url": "https://github.com/Deepleakk/Parroot",
+        "label": "My Fav Anime Stream Website",
+        "url": "https://miruro.moe",
         "style": "tonal"
       }
     ],
