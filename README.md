@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="Me? I Love To Something Like..."></picture>
 
-<a href="https://github.com/Deepleakk/Parroot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-parroot-dark.svg"><img src="assets/project-parroot-light.svg" width="49%" alt="Parroot"></picture></a>&nbsp;<a href="https://github.com/Deepleakk/Kuretune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kuretune-dark.svg"><img src="assets/project-kuretune-light.svg" width="49%" alt="Kuretune"></picture></a>
+<a href="https://github.com/Deepleakk/Parroot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-parroot-dark.svg"><img src="assets/project-parroot-light.svg" width="49%" alt="Parroot"></picture></a>&nbsp;<a href="https://github.com/Deepleakk/LainIwakura-WhatsappBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lainiwakura-whatsappbot-dark.svg"><img src="assets/project-lainiwakura-whatsappbot-light.svg" width="49%" alt="LainIwakura-WhatsappBot"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Never Used Many Tools In My Live But..."></picture>
 

@@ -120,13 +120,16 @@
     "source": "manual",
     "repos": [
       "Parroot",
-      "Kuretune"
+      "LainIwakura-WhatsappBot"
     ],
     "overrides": {
       "Parroot": {
         "shape": "gem"
       },
       "Kuretune": {
+        "shape": "gem"
+      },
+      "LainIwakura-WhatsappBot": {
         "shape": "gem"
       }
     },
