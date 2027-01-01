@@ -1,5 +1,5 @@
 {
- "key": "a6e617bc",
+ "key": "b2d933eb",
  "stars": 6,
  "contributions": 394,
  "repos": 20,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "JavaScript",
-   10293442
+   10293989
   ],
   [
    "HTML",
@@ -149,12 +149,21 @@
  },
  "pins": [
   {
-   "name": "i",
-   "url": "https://github.com/Deepleakk/i",
-   "text": "",
+   "name": "LainIwakura-WhatsappBot",
+   "url": "https://github.com/Deepleakk/LainIwakura-WhatsappBot",
+   "text": "Lain Iwakura Is An Automated Whatsapp Bot Created By Me",
    "fork": false,
-   "stars": 1,
-   "language": "HTML",
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Parroot",
+   "url": "https://github.com/Deepleakk/Parroot",
+   "text": "A terminal app for Android built on a proot distro - Parrot OS userland without root.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   }
  ],
@@ -225,7 +234,7 @@
   {
    "name": "LainIwakura-WhatsappBot",
    "url": "https://github.com/Deepleakk/LainIwakura-WhatsappBot",
-   "text": "Lain Iwakura — bot WhatsApp (YawaZenWA)",
+   "text": "Lain Iwakura Is An Automated Whatsapp Bot Created By Me",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
