@@ -1,5 +1,5 @@
 {
- "key": "ffbd0091",
+ "key": "df2c1812",
  "stars": 6,
  "contributions": 387,
  "repos": 19,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 5
  },
  "pins": [
